@@ -1,2 +1,3 @@
-.vscode
 .DS_STORE
+config.bat
+node_modules
